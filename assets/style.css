@@ -29,3 +29,9 @@ a{color:var(--green)}
 ul{padding-left:1.2em}li{margin:.35em 0}
 footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.16em;padding:48px 20px}
 @media(max-width:700px){.hero{grid-template-columns:1fr;gap:28px}.wrap{padding:36px 18px 60px}.nav{gap:16px}}
+
+/* 照片與背景無縫融合 2026-12-24 */
+.hero-art img{mix-blend-mode:multiply;filter:saturate(.92)}
+img.page{mix-blend-mode:multiply;border-radius:0;margin:24px 0;width:100vw;max-width:880px;position:relative;left:50%;transform:translateX(-50%)}
+.brand img{mix-blend-mode:multiply}
+.video,.map{border-radius:0;width:100vw;max-width:880px;position:relative;left:50%;transform:translateX(-50%)}
