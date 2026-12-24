@@ -35,3 +35,8 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;letter-spacing:.16e
 img.page{mix-blend-mode:multiply;border-radius:0;margin:24px 0;width:100vw;max-width:880px;position:relative;left:50%;transform:translateX(-50%)}
 .brand img{mix-blend-mode:multiply}
 .video,.map{border-radius:0;width:100vw;max-width:880px;position:relative;left:50%;transform:translateX(-50%)}
+
+/* 首頁主視覺加強 2026-12-24：放大、羽化邊緣融入背景、柔和陰影 */
+.hero-art{position:relative}
+.hero-art::before{content:'';position:absolute;inset:8% 4%;background:radial-gradient(ellipse at center,var(--sage) 0%,transparent 68%);opacity:.55;z-index:0}
+.hero-art img{position:relative;z-index:1;width:min(100%,420px);max-height:600px;-webkit-mask-image:radial-gradient(ellipse 88% 92% at center,#000 62%,transparent 98%);mask-image:radial-gradient(ellipse 88% 92% at center,#000 62%,transparent 98%);filter:saturate(.95) contrast(1.03) drop-shadow(0 18px 28px rgba(30,77,59,.14))}
